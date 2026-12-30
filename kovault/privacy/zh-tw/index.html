@@ -3,16 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ko Vault 隱私政策 | Chidi International Limited</title>
-<meta name="description" content="了解 Ko Vault 如何在裝置本機保存及加密保險箱資料，以及備份、刪除和選用第三方服務的資料處理方式。">
+<title>KoVault 隱私政策 | Chidi International Limited</title>
+<meta name="description" content="保險箱內容加密保存在裝置上。應用程式不提供雲端帳號或自動同步。測試或更新匯率、查詢商品、購買及檢查訂單時會連線至相應的第三方。">
 <link rel="stylesheet" href="/style.css">
 <link rel="canonical" href="https://yonyva.com/kovault/privacy/zh-tw/">
-</head>
+<style>.policy .pick{display:flex;flex-wrap:wrap;gap:10px;margin:1.4rem 0}.policy .pick a{display:inline-block;border:1px solid currentColor;border-radius:12px;padding:.46rem .85rem;text-decoration:underline;text-underline-offset:3px}.policy .request{padding:1.2rem 1.5rem;border:1px solid #8099b588;border-radius:16px}.policy .request h2{margin-top:0}.policy .version{font-size:1.7rem;border-top:1px solid #8099b580;padding-top:1.6rem;margin:2.6rem 0 1rem}.policy [id]{scroll-margin-top:100px}.policy p{overflow-wrap:anywhere}.policy a:focus-visible{outline:3px solid currentColor;outline-offset:3px}</style></head>
 <body>
-<header><div class="wrap"><nav><a class="brand" href="/">Ko Vault</a></nav></div></header>
+<header><div class="wrap"><nav><a class="brand" href="/">KoVault</a></nav></div></header>
 <main class="wrap policy">
 <nav aria-label="政策語言"><a href="/kovault/privacy/">简体中文</a> · <a href="/kovault/privacy/en/">English</a> · <a href="/kovault/privacy/zh-tw/" lang="zh-TW" aria-current="page">繁體中文</a></nav>
-<h1>Ko Vault 隱私政策</h1>
+<h1>Ko Vault 隱私權政策</h1><p>更新日期為 2026 年 12 月 31 日。請按照已安裝的版本閱讀。</p><p>Chidi International Limited · KoVault · <code>com.chidi.kovault</code> · <a href="mailto:chiditw@gmail.com">chiditw@gmail.com</a></p><div class="pick" aria-label="選取版本"><a href="#v200">KoVault 2.0.0</a><a href="#v1016">Ko Vault 1.0.16</a><a href="#delete">管理與刪除資料</a></div><section id="delete" class="request"><h2>管理與刪除資料</h2><p>KoVault 不提供雲端帳號。裝置上的資料可在應用程式內刪除。移入資源回收筒的項目可再個別清除。解除安裝或清除應用程式儲存空間前，請先確認要保留的備份。匯出至雲端硬碟或其他應用程式的副本，須在該服務中另行刪除。</p><p>若要查詢或申請刪除我們收到的諮詢郵件及其附件，請從原聯絡信箱來信，說明大致日期。 <a href="mailto:chiditw@gmail.com?subject=KoVault%20data%20request">chiditw@gmail.com</a></p><p>請勿傳送 PIN、金鑰、備份或付款卡資料。依法或為履行財稅義務須保留的紀錄可能無法立即刪除。Google 和其他服務商各自管理其持有的交易、診斷和網路紀錄。如有相關要求，請直接聯絡對應服務商。</p></section><h2 id="v200" class="version">KoVault 2.0.0</h2><div class="note"><p>保險箱內容加密保存在裝置上。應用程式不提供雲端帳號或自動同步。測試或更新匯率、查詢商品、購買及檢查訂單時會連線至相應的第三方。</p></div>
+<section><h2>1. 裝置本機保存的內容</h2>
+<p>KoVault 在裝置的應用程式私人空間加密儲存便箋、密碼、帳目、卡證、相片和檔案。不要求雲端帳號，也不自動同步。PIN 用於存取保護，生物辨識由系統執行，應用程式不會取得生物辨識範本。</p></section>
+<section><h2>2. PIN、權限與裝置存取</h2>
+<p>本機可開啟「僅使用 PIN」。變更選項或修改 PIN 需要目前的主 PIN。裝置支援並允許生物辨識時，由 Android 執行驗證。應用程式不會取得指紋或臉部範本。PIN 用於存取控制。本機金鑰由 Android Keystore 保護。</p><p>檔案和相片透過系統選取器匯入。Android 9 或更早版本匯出相片時可能需儲存空間權限。網路權限用於匯率、商品與訂單請求。 2.0.0 已移除掃碼換機和啟動 APK 安裝的功能，不會要求裝置位置、附近 Wi-Fi 或相機權限。</p></section>
+<section><h2>3. 網路活動與第三方服務</h2>
+<p>僅在你測試連線或手動更新匯率時，應用程式才會透過 HTTPS 向 <a href="https://frankfurter.dev/">Frankfurter</a> 或指定的服務要求報價，對方可見請求幣別。KoVault 不會附加帳目、密碼庫內容、筆記或附件。自訂設定在本機加密儲存，不隨備份匯出。</p><p>匯率服務及其網路服務商可使用 IP 位址限制請求頻率及防止濫用。自訂服務會收到你為其設定的網址參數及驗證資訊，例如網址中的金鑰、Bearer 權杖或 X-API-Key 標頭。請只設定可信服務。</p><p>支持開發者是自願的一次性購買，不會自動續費，也不影響功能。可離線瀏覽支持頁。付款或檢查訂單時，KoVault 會連線至 Google Play，暫時處理商品編號、購買權杖和訂單狀態，用於核對訂單及確認消費。此流程不會傳送保險庫內容。 訂單中斷時，本機保留待核對標記。可在支持頁手動檢查，不會自動發起新付款。</p><p>購買記錄用於處理訂單、核對交易及防範詐欺。診斷資料及裝置或其他識別碼可能與 Google 等服務提供者分享，用於提供功能、排除故障、分析效能及防範濫用。</p><p>Google Play Billing Library 可能向 Google 傳送付款流程的技術診斷資料；依據程式庫版本及操作，資料可能包括請求結果、錯誤及耗時、應用程式套件名稱與版本、Billing Library 版本、隨機工作階段識別碼，以及裝置型號、Android 版本、語言、時區和網路類型等環境資訊。連線時 Google 也會收到 IP 位址等網路資訊。這些診斷資料用於 Google Play Billing 的運作及疑難排解，不包含你的保險箱檔案、密碼或照片。我們可能透過 Play Console 查看銷售、退款及結算紀錄，以處理訂單問題、核對收入及履行適用的會計或稅務責任。Google 依其政策處理交易與診斷紀錄。我們無法代你刪除 Google 帳戶內的交易紀錄或 Google 的 Billing 診斷紀錄，應用程式亦沒有統一刪除第三方服務紀錄的功能。請參閱 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p></section>
+<section><h2>4. 備份、保留與刪除</h2>
+<p>建立備份前可檢查內容。備份可包含資源回收筒資料、已儲存的匯率及上次報價。自訂匯率介面設定、草稿、便箋編輯的復原紀錄及本機匯出紀錄不隨新備份轉移。已匯出的備份與回退副本需要另外管理。</p><p>另存或分享加密備份時，所選文件服務、應用程式或雲端硬碟可以保留副本。分享連結最多提供一小時唯讀存取權，可提前撤銷。已開始的讀取可以完成，撤銷不會刪除已儲存的副本。請分開保管備份與密碼。</p><p>資料會留在裝置上，直到刪除或清除應用程式資料。資源回收筒內的項目可在七天內還原或提前清除。還原前建立的加密回退副本保留在私人空間。刪除庫內資料不會刪除既有備份、回退副本或匯出檔案。換機或移除前請先驗證備份，妥善保管原主 PIN 與備份密碼。</p></section>
+<section><h2>5. 分享、剪貼簿與桌面小工具</h2>
+<p>檔案或相片的暫時分享連結最長有效 60 秒，重新上鎖後撤回未使用的授權。原始相片可能包含位置資訊。移除 EXIF 的 JPEG 預覽仍有可見畫面。傳出的便箋、原件、已儲存的副本、剪貼簿和公開的桌面便箋文字不會因上鎖而自動消失。</p><p>系統選取器提供你選擇的項目。舊版 Android 匯出時可能需要儲存空間寫入權限。匯入保留原檔。原圖可能含拍攝位置。分享、匯出或使用其他應用程式開啟後，接收方可能保留副本。多頁便箋分享的暫時連結最長一小時，已送出的副本仍由接收方控制。桌面便箋正文能在主程式上鎖時顯示，請按需關閉。剪貼簿內容可能被其他應用程式讀取。</p></section>
+<section>
+<h2>6. 你聯絡我們時提供的資訊</h2>
+<p>如果你寄送電子郵件給我們，我們會收到你的電子郵件地址、訊息內容及你選擇附上的檔案，並用於回覆你的請求。請勿傳送保險箱 PIN、帳戶密碼或不必要的敏感檔案。你的電子郵件服務提供者可能會處理傳送及儲存郵件所需的資訊。你可以聯絡我們，查詢或要求刪除我們透過電子郵件收到的資訊。只保存在你裝置上的保險箱內容，請在該裝置上自行管理。</p>
+</section>
+
+<section>
+<h2>7. 政策更新</h2>
+<p>如果應用程式功能或資料處理方式有所變更，我們會更新本頁及最後更新日期。使用相關功能前，請查看當時適用的政策。</p>
+</section>
+
+<section>
+<h2>8. 隱私聯絡方式</h2>
+<p>公司：<strong>Chidi International Limited</strong><br>應用程式：Ko Vault<br>套件名稱：<code>com.chidi.kovault</code><br>電子郵件：<a href="mailto:chiditw@gmail.com">chiditw@gmail.com</a><br>網站：<a href="https://yonyva.com">yonyva.com</a></p>
+</section>
+
+<h2 class="version" id="v1016">Ko Vault 1.0.16</h2>
 <p>生效及最後更新日期：2026 年 11 月 19 日。Chidi International Limited 提供 Ko Vault Android 應用程式（套件名稱 <code>com.chidi.kovault</code>）。如有隱私問題，請聯絡 <a href="mailto:chiditw@gmail.com">chiditw@gmail.com</a>。</p>
 <div class="note"><p><strong>簡要說明：</strong>保險箱資料保存在你的裝置本機並經過加密。Ko Vault 不提供開發者雲端帳號或伺服器同步。選用的匯率更新、支持開發者及訂單查詢會連接相應第三方服務。本地 Wi-Fi 換機會將受密碼保護的加密備份傳送到你選擇的裝置。</p></div>
 
